@@ -6,8 +6,14 @@
 
 ## 📱 Producto Final (Capturas)
 *(Capturas de pantalla de la aplicación funcionando: pantalla de carga/splash, catálogo en móvil vertical y adaptable en tablet/horizontal).*
+![Uploading Screenshot_20261019_192545.png…]()
 
-```
+
+```<img width="1080" height="2424" alt="Screenshot_20261019_192904" src="https://github.com/user-attachments/assets/b7c9f054-5bb5-4bf2-b824-d2e01b3281d1" />
+<img width="1080" height="2424" alt="Screenshot_20261019_192946" src="https://github.com/user-attachments/assets/845d6e19-5a1a-4efd-93d0-4f4cb92cde91" />
+
+
+
 [Pantalla de Carga (Splash Screen)]  -->  [Catálogo Responsive (Grid Adaptativo) + Carrito 🛒]
 ```
 
