@@ -6,10 +6,11 @@
 
 ## 📱 Producto Final (Capturas)
 *(Capturas de pantalla de la aplicación funcionando: pantalla de carga/splash, catálogo en móvil vertical y adaptable en tablet/horizontal).*
+<img width="1080" height="2424" alt="Screenshot_20261019_192946" src="https://github.com/user-attachments/assets/e4abce38-ac1a-49b1-8c50-6571f92252b8" />
 
-```
-[Pantalla de Carga (Splash Screen)]  -->  [Catálogo Responsive (Grid Adaptativo) + Carrito 🛒]
-```
+<img width="1080" height="2424" alt="Screenshot_20261019_192904" src="https://github.com/user-attachments/assets/70a95765-323e-4080-88fa-fc541c21d96d" />
+<img width="2560" height="1600" alt="Screenshot_20261019_192545" src="https://github.com/user-attachments/assets/d981106a-4ba9-4319-975f-cc375f248ecc" />
+
 
 ## 🎯 Objetivo del reto
 Comprender la fragmentación de pantallas en Android y resolver los problemas de visualización en distintos perfiles de dispositivos. Pasar de un diseño estático (una lista lineal que se deforma) a una interfaz *responsive* (una cuadrícula inteligente con `LazyVerticalGrid`) utilizando componentes de Jetpack Compose que calculan el espacio disponible en tiempo real.
